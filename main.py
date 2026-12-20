@@ -11,8 +11,8 @@ import os
 import tempfile
 
 LINE = (
-    "★★★★★ Beeps like the house is on fire; I snooze like a hostage "
-    "negotiator. Six years in, neither of us has won a single morning."
+    "★★★★★ Fire-alarm shriek at 6:30; snooze button worn smooth by "
+    "six years of hostage negotiations. Would lose again tomorrow."
 )
 
 

@@ -8,7 +8,7 @@ An entry for the make.fun bounty "Funniest One-Line Alarm Clock Review":
 a program that writes one short review of an alarm clock, the kind of
 blurb you would read half awake.
 
-> ★★★★★ Beeps like the house is on fire; I snooze like a hostage negotiator. Six years in, neither of us has won a single morning.
+> ★★★★★ Fire-alarm shriek at 6:30; snooze button worn smooth by six years of hostage negotiations. Would lose again tomorrow.
 
 ## Run
 
@@ -16,7 +16,7 @@ blurb you would read half awake.
 python3 main.py
 ```
 
-This writes the line to `/output/entry.txt` (UTF-8, single line, 128
+This writes the line to `/output/entry.txt` (UTF-8, single line, 123
 characters). To write somewhere else, set `MAKEFUN_OUTPUT_DIR`:
 
 ```sh
